@@ -1,0 +1,235 @@
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 35px;
+}
+
+header p {
+  font-size: 18px;
+}
+
+/* Navigation */
+nav {
+  margin-top: 20px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main Content */
+main {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+  margin: 20px 0;
+}
+
+section h2 {
+  color: #0d6efd;
+  text-align: center;
+  font-size: 28px;
+}
+section h3 {
+  color: #333;
+}
+
+/* Home Section */
+#home {
+  text-align: center;
+  background-color: white;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+#home h2 {
+  font-size: 32px;
+}
+#home p {
+  font-size: 18px;
+}
+/* Form */
+form {
+  margin-top: 20px;
+}
+
+label {
+  font-weight: bold;
+}
+input,
+textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+input {
+  width: 250px;
+}
+textarea {
+  resize: vertical;
+}
+
+/* Buttons */
+button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #084298;
+}
+
+/* Services */
+#services {
+  text-align: center;
+}
+
+article {
+  display: inline-block;
+  vertical-align: top;
+  width: 220px;
+  min-height: 210px;
+  background-color: white;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+article h3 {
+  color: #0d6efd;
+}
+
+/* How It Works */
+#how {
+  background-color: white;
+  border-radius: 10px;
+}
+
+#how ol {
+  max-width: 700px;
+  margin: auto;
+}
+
+#how li {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #f4f7fb;
+  border-left: 5px solid #0d6efd;
+}
+
+/* Provider Section */
+section:not(#home):not(#services):not(#how):not(#about):not(#contact) {
+  text-align: center;
+  background-color: white;
+  border-radius: 10px;
+}
+
+/* About */
+#about {
+  background-color: white;
+  border-radius: 10px;
+}
+#about p {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+/* Contact */
+#contact {
+  background-color: white;
+  border-radius: 10px;
+  text-align: center;
+}
+
+#contact form {
+  max-width: 500px;
+  margin: auto;
+}
+
+#contact input {
+  width: 80%;
+}
+
+#contact textarea {
+  width: 80%;
+}
+
+/* Horizontal Line */
+hr {
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+/* Footer */
+footer {
+  background-color: #212529;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+footer h3 {
+  color: white;
+  font-size: 24px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 28px;
+  }
+
+  nav a {
+    display: block;
+    margin: 8px;
+  }
+
+  main {
+    width: 95%;
+  }
+
+  article {
+    width: 80%;
+  }
+
+  input,
+  textarea {
+    width: 80%;
+  }
+}
